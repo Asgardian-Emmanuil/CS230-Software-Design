@@ -1,2 +1,27 @@
 # CS230-Software-Design
 CS 230 Portfolio Project - Draw It or Lose It Software Design Document for SNHU
+
+
+## Briefly summarize The Gaming Room client and their software requirements. Who was the client? What type of software did they want you to design?
+
+The client for this project was The Gaming Room, a company interested in expanding its existing Android-based game, Draw It or Lose It, to additional platforms. The game is based on a team-oriented drawing and guessing concept in which players attempt to identify images that are progressively revealed over a limited period of time. The client wanted a software design that would support multiple operating systems, allow multiple concurrent games and users, maintain strong security controls, and scale efficiently as the number of players increased. The project required evaluating operating platforms, designing a distributed system architecture, addressing memory and storage management considerations, and developing recommendations for long-term deployment and growth.
+
+## What did you do particularly well in developing this documentation?
+
+One area I believe I did particularly well was analyzing and comparing multiple operating platforms and presenting recommendations based on specific business and technical requirements. Throughout the projects, I evaluated Linux, Windows, macOS, mobile platforms, and cloud-based solutions while considering factors such as scalability, security, performance, licensing costs, and maintainability. I also believe I effectively organized the information into a professional software design document that could be understood by both technical and nontechnical stakeholders. As the document evolved through each project, I became more comfortable communicating technical concepts and justifying design decisions with clear reasoning.
+
+## What about the process of working through a design document did you find helpful when developing the code?
+
+Working through the software design document before writing code helped me better understand the system requirements and architecture. The design process encouraged me to think about how different components would interact, how users would access the application, and how system resources would be managed. By creating UML diagrams, evaluating design patterns, and documenting system requirements, I developed a clear roadmap before implementation began. This reduced confusion during development because major design decisions had already been considered. I gained a greater appreciation for the role documentation plays in software engineering and how effective planning can reduce future development challenges.
+
+## If you could choose one part of your work on these documents to revise, what would you pick? How would you improve it?
+
+If I could revise one section of the software design document, I would further expand the evaluation and recommendation portions. While I provided detailed comparisons of operating systems, storage management, memory management, and distributed systems, I believe additional real-world cost analysis and cloud deployment considerations could strengthen the final recommendations. I would also incorporate more detailed performance estimates and scalability projections to provide The Gaming Room with additional information for decision-making. Expanding these areas would make the document even more useful as a long-term planning resource.
+
+## How did you interpret the user’s needs and implement them into your software design? Why is it so important to consider the user’s needs when designing?
+
+I interpreted the user's needs by carefully reviewing The Gaming Room's requirements and identifying the business goals behind each request. The client wanted a secure, scalable, multi-platform gaming application capable of supporting many users simultaneously. These requirements influenced decisions related to system architecture, security, distributed computing, memory management, storage management, and operating platform selection. Considering the user's needs is essential because software exists to solve problems for its users. If design decisions are made without understanding user requirements, the resulting application may fail to meet expectations regardless of how well it is technically implemented. User-centered design helps ensure that technical solutions align with business objectives and user experiences.
+
+## How did you approach designing software? What techniques or strategies would you use in the future to analyze and design a similar software application?
+
+My approach to software design focused on understanding requirements first and then selecting architectural solutions that best met those requirements. I began by analyzing the client's objectives, identifying functional and nonfunctional requirements, and evaluating alternative technologies. UML modeling, design patterns, platform evaluations, and architectural comparisons helped organize the design process and support decision-making. In future projects, I would continue using these techniques while placing additional emphasis on iterative design reviews, risk assessment, cloud architecture planning, and security analysis. This course demonstrated the importance of building a strong design foundation before implementation begins and reinforced the value of documentation as both a planning and communication tool throughout the software development lifecycle.
